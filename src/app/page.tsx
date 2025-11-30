@@ -1,6 +1,12 @@
+import Hero from "../../component/Hero"
+import TypeBar from "../../component/TypeBar/page"
+
 const Homepage = () => {
   return (
-    <div className=''>Homepage</div>
+    <div>
+      <Hero />
+      <TypeBar />
+    </div>
   )
 }
 
